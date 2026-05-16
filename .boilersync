@@ -1,0 +1,15 @@
+{
+  "template": "https://github.com/openbase-community/templates.git#skills",
+  "template_commit": "54c639473202479cfa4d1bc7a39d4ae4159e6efb",
+  "name_snake": "marketing_video",
+  "name_pretty": "Marketing Video",
+  "variables": {
+    "name_snake": "marketing_video",
+    "name_pretty": "Marketing Video",
+    "repo_name_kebab": "marketing-video-skill",
+    "repo_name_pretty": "Marketing Video Skill",
+    "author_github_name": "gabemontague",
+    "skill_description": "Create marketing videos from raw ideation transcripts using a markdown planning pass, recipe timelines, visual/music cue planning, and local ffmpeg rendering conventions.",
+    "skill_trigger_summary": "Use when turning raw ideation transcripts or text into planned and rendered marketing promo videos."
+  }
+}
